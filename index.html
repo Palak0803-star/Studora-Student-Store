@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Studora | Student Essentials Store</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Studora<span>.</span></div>
+
+        <input id="search" type="search" placeholder="Search student essentials..." oninput="renderProducts()">
+
+        <div class="cart-badge">
+            🛒 Cart: <span id="cartCount">0</span>
+        </div>
+    </header>
+
+    <section class="hero">
+
+        <h1>Your Campus Needs, All in One Place.</h1>
+
+        <p>
+            Shop stationery, study supplies,
+            campus essentials and useful tech accessories.
+        </p>
+
+        <a href="#shop">Explore Products</a>
+
+    </section>
+
+    <main id="shop">
+
+        <div class="section-title">
+            <h2>Shop Student Essentials</h2>
+            <span id="productCount"></span>
+        </div>
+
+        <div class="filters">
+
+            <button class="active" onclick="setCategory('All',this)">
+                All
+            </button>
+
+            <button onclick="setCategory('Stationery',this)">
+                Stationery
+            </button>
+
+            <button onclick="setCategory('Study',this)">
+                Study
+            </button>
+
+            <button onclick="setCategory('Campus',this)">
+                Campus
+            </button>
+
+            <button onclick="setCategory('Tech',this)">
+                Tech
+            </button>
+
+        </div>
+
+        <div class="layout">
+
+            <section class="products" id="products"></section>
+
+            <aside class="cart">
+
+                <h2>Your Cart</h2>
+
+                <div id="cartItems">
+                    <p class="empty">Your cart is empty.</p>
+                </div>
+
+                <div class="totals">
+
+                    <p>
+                        <span>Subtotal</span>
+                        <span id="subtotal">₹0</span>
+                    </p>
+
+                    <p>
+                        <span>Discount (10%)</span>
+                        <span id="discount">-₹0</span>
+                    </p>
+
+                    <p>
+                        <span>GST (18%)</span>
+                        <span id="gst">₹0</span>
+                    </p>
+
+                    <p>
+                        <span>Delivery</span>
+                        <span id="delivery">₹0</span>
+                    </p>
+
+                    <p class="grand">
+                        <span>Total</span>
+                        <span id="total">₹0</span>
+                    </p>
+
+                </div>
+
+                <button class="checkout" onclick="checkout()">
+                    Place Order
+                </button>
+
+                <p class="empty note">
+                    Free delivery on orders of ₹1,000 or more.
+                </p>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer>
+        © 2026 Studora Student Store |
+        Built with HTML, CSS & JavaScript
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
